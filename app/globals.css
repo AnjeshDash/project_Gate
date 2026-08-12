@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+:root {
+  --background: #030712;
+  --foreground: #f9fafb;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* KaTeX overrides for dark theme */
+.katex { color: #e5e7eb; }
+.katex-display { color: #e5e7eb; overflow-x: auto; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #374151; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #4b5563; }
+
+/* Question content */
+.question-content { line-height: 1.8; }
+.question-content table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+.question-content th, .question-content td { border: 1px solid #374151; padding: 0.5rem 0.75rem; text-align: left; }
+.question-content th { background: #1f2937; font-weight: 600; }
+.question-content tr:nth-child(even) td { background: #111827; }
+
+/* Animations */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fadeIn { animation: fadeIn 0.2s ease-out; }
